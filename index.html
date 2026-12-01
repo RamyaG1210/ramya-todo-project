@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ramya G's beginner-friendly task planner.">
+  <title>Taskflow | Ramya G</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="glow glow-a"></div><div class="glow glow-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#">task<span>flow</span><i>✳</i></a>
+    <span class="top-note">A LITTLE PROGRESS EVERY DAY</span>
+  </header>
+
+  <main class="app-shell">
+    <section class="welcome">
+      <p class="eyebrow">YOUR PERSONAL SPACE</p>
+      <h1>Make today <span>count.</span></h1>
+      <p class="subheading">One task at a time. You've got this.</p>
+    </section>
+
+    <section class="task-panel" aria-label="Task manager">
+      <div class="panel-heading">
+        <div><p class="eyebrow">MY CHECKLIST</p><h2>Today's tasks</h2></div>
+        <div class="count-pill"><strong id="remaining-count">0</strong><span>left</span></div>
+      </div>
+
+      <form id="task-form" class="add-form">
+        <label class="visually-hidden" for="task-input">Enter a task</label>
+        <input id="task-input" type="text" placeholder="What would you like to do?" maxlength="120" autocomplete="off">
+        <button type="submit" class="add-button">＋ <span>Add task</span></button>
+      </form>
+      <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter tasks">
+          <button type="button" class="filter active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="active" aria-pressed="false">Active</button>
+          <button type="button" class="filter" data-filter="done" aria-pressed="false">Done</button>
+        </div>
+        <button id="clear-completed" class="clear-button" type="button">Clear completed</button>
+      </div>
+
+      <ul id="task-list" class="task-list" aria-label="Your tasks"></ul>
+      <div id="empty-state" class="empty-state">
+        <span class="empty-icon">✧</span>
+        <h3>Nothing on your list yet</h3>
+        <p>Add a task above and make a little progress.</p>
+      </div>
+      <p class="save-note"><span class="save-dot"></span> Your tasks are saved on this device automatically.</p>
+    </section>
+
+    <footer class="app-footer">
+      <span>Designed & built by <strong>Ramya G</strong></span>
+      <a href="mailto:ramya.g_25am@kgkite.ac.in">Say hello ↗</a>
+    </footer>
+  </main>
+</body>
+</html>
